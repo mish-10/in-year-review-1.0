@@ -1,0 +1,6 @@
+{
+  "name": "Year-in-Review Analyst",
+  "description": "Clean document-driven year-in-review dashboard with drag-and-drop file extraction, rule-based activity analysis, and yearly summary reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
